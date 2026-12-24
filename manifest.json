@@ -1,0 +1,16 @@
+{
+  "name": "HTMLStore",
+  "short_name": "HTMLStore",
+  "description": "Toko HTML Store - Beli template HTML keren",
+  "start_url": "/HTMLstore-website/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://htmlstoreweb.github.io/HTMLstore-website/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
